@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GARSA Industries | Válvulas Industriales</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0f172a;
+            color: white;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(15,23,42,0.8), rgba(15,23,42,0.8)),
+                        url('https://images.unsplash.com/photo-1581092160607-ee22621dd758') center/cover;
+            color: white;
+            padding: 100px 60px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #2563eb;
+            color: white;
+            padding: 14px 30px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 80px 60px;
+        }
+
+        .section-title {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #0f172a;
+        }
+
+        .about p {
+            max-width: 800px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            border: 1px solid #e5e7eb;
+            padding: 30px;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #1e293b;
+        }
+
+        .why li {
+            margin-bottom: 10px;
+        }
+
+        .contact {
+            background: #f8fafc;
+        }
+
+        form {
+            max-width: 600px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+        }
+
+        footer {
+            background: #0f172a;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>GARSA Industries</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section class="hero" id="inicio">
+    <h2>Soluciones confiables en válvulas industriales</h2>
+    <p>Especialistas en suministro de válvulas para aplicaciones industriales</p>
+    <a href="#contacto" class="btn">Contáctanos</a>
+</section>
+
+<section class="about" id="nosotros">
+    <h2 class="section-title">Quiénes Somos</h2>
+    <p>
+        GARSA Industries es una empresa dedicada a la comercialización de válvulas industriales,
+        enfocada en ofrecer productos confiables, de alta calidad y un servicio profesional
+        para distintos sectores de la industria.
+    </p>
+</section>
+
+<section id="productos">
+    <h2 class="section-title">Nuestros Productos</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Válvulas de Compuerta</h3>
+            <p>Diseñadas para control de flujo en líneas industriales.</p>
+        </div>
+        <div class="card">
+            <h3>Válvulas de Bola</h3>
+            <p>Operación rápida y sellado eficiente.</p>
+        </div>
+        <div class="card">
+            <h3>Válvulas de Globo</h3>
+            <p>Control preciso de caudal.</p>
+        </div>
+        <div class="card">
+            <h3>Válvulas Check</h3>
+            <p>Prevención de retorno de flujo.</p>
+        </div>
+    </div>
+</section>
+
+<section class="why">
+    <h2 class="section-title">¿Por qué GARSA Industries?</h2>
+    <ul>
+        <li>✔ Productos confiables y durables</li>
+        <li>✔ Atención personalizada</li>
+        <li>✔ Soporte técnico</li>
+        <li>✔ Cumplimiento y seriedad</li>
+    </ul>
+</section>
+
+<section class="contact" id="contacto">
+    <h2 class="section-title">Contacto</h2>
+    <form>
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <input type="tel" placeholder="Teléfono">
+        <textarea rows="5" placeholder="Mensaje"></textarea>
+        <button class="btn" type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2025 GARSA Industries | Válvulas Industriales</p>
+</footer>
+
+</body>
+</html>
